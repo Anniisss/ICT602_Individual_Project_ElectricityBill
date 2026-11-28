@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#F4F7FC">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center"
+        android:src="@drawable/electricity"
+        android:scaleType="fitCenter"
+        android:contentDescription="ElectricityBill Logo"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ElectricityBill"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#193B65"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to ElectricityBill"
+        android:textSize="17sp"
+        android:textColor="#718096"
+        android:gravity="center"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage and calculate your monthly electricity bill easily."
+        android:textSize="14sp"
+        android:textColor="#52657A"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="45dp"/>
+
+    <Button
+        android:id="@+id/btnOpenCalculator"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="START CALCULATING"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#245A96"/>
+
+    <Button
+        android:id="@+id/btnOpenAbout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:text="ABOUT APPLICATION"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#718096"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="© 2026 ElectricityBill. All Rights Reserved."
+        android:textSize="12sp"
+        android:textColor="#71839C"
+        android:gravity="center"
+        android:padding="12dp"/>
+
+</LinearLayout>

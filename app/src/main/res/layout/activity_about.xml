@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F6FC">
+
+    <!-- TITLE BAR WITHOUT LOGO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#17365D"
+        android:paddingStart="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ElectricityBill"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- SCROLLABLE CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- PAGE HEADING -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About Application"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#193B65" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="20dp"
+                android:text="Get to know the developer and application"
+                android:textSize="14sp"
+                android:textColor="#71839C" />
+
+            <!-- BOX 1: STUDENT INFORMATION -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:elevation="3dp"
+                android:padding="22dp"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/ivStudentPhoto"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/anis"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Student photo"
+                    android:layout_marginBottom="18dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Student Information"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#193B65"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:id="@+id/tvStudentName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Full Name: Anis Natasha Elyana Binti Ahmad Sani"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvStudentId"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Student ID: 2024420878"
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvCourse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Course: CDCS251 Bachelor of Computer Science (Hons.) Netcentric Computing"
+                    android:textSize="15sp"
+                    android:textColor="#333333" />
+
+            </LinearLayout>
+
+            <!-- BOX 2: ABOUT ELECTRICITYBILL -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:elevation="3dp"
+                android:padding="18dp"
+                android:layout_marginBottom="16dp">
+
+                <!-- APPLICATION LOGO WITH BORDER -->
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/bg_logo_border"
+                    android:padding="10dp"
+                    android:src="@drawable/icon"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="ElectricityBill Logo" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="About ElectricityBill"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#193B65"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ElectricityBill is an Android application designed to calculate monthly electricity charges based on electricity usage and rebate percentage. Users can also save, view, edit and delete their bill records."
+                    android:textSize="15sp"
+                    android:textColor="#333333"
+                    android:lineSpacingExtra="5dp" />
+
+            </LinearLayout>
+
+            <!-- BOX 3: HOW TO USE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:elevation="3dp"
+                android:padding="18dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="How to Use the Application"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#193B65"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Select the billing month.&#10;2. Enter electricity usage in kWh.&#10;3. Choose a rebate percentage between 0% and 5%.&#10;4. Press Calculate Bill to calculate the charges.&#10;5. View the calculation result on the main page.&#10;6. Press View Bill History to see saved records.&#10;7. Select a record to view its details, edit or delete it."
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:lineSpacingExtra="6dp" />
+
+            </LinearLayout>
+
+            <!-- BOX 4: APPLICATION WEBSITE -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:elevation="3dp"
+                android:padding="18dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Application Website"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#193B65"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:id="@+id/tvGithubLink"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="https://github.com/Anniisss/ElectricityBill"
+                    android:textSize="14sp"
+                    android:textColor="#245B91"
+                    android:autoLink="web" />
+
+            </LinearLayout>
+
+            <!-- START CALCULATING -->
+            <Button
+                android:id="@+id/btnGoCalculator"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="4dp"
+                android:backgroundTint="#245A96"
+                android:text="START CALCULATING"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <!-- BACK TO HOME -->
+            <Button
+                android:id="@+id/btnBackHome"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="#193B65"
+                android:text="BACK TO HOME"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <!-- COPYRIGHT -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2026 ElectricityBill. All Rights Reserved."
+                android:textSize="12sp"
+                android:textColor="#71839C"
+                android:gravity="center"
+                android:padding="12dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
