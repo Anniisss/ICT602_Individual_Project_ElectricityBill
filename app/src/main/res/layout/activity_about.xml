@@ -205,7 +205,7 @@
                     android:id="@+id/tvGithubLink"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="https://github.com/Anniisss/ElectricityBill"
+                    android:text="https://github.com/Anniisss/ICT602_Individual_Project_ElectricityBill"
                     android:textSize="14sp"
                     android:textColor="#245B91"
                     android:autoLink="web" />
